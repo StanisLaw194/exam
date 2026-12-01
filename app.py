@@ -28,7 +28,7 @@ def main():
         group = input("Введіть групу товарів: ").strip()
 
         result = calculate_duty(amount, group)
-        print(f"Сума мита: {result:.2f}")
+        print(f"Сума мита***: {result:.2f}")
 
     except ValueError as error:
         print(f"Помилка: {error}")
