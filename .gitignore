@@ -1,4 +1,4 @@
-# Python
+
 __pycache__/
 *.py[cod]
 .venv/
@@ -7,7 +7,7 @@ venv/
 .coverage
 htmlcov/
 
-# Terraform
+
 .terraform/
 *.tfstate
 *.tfstate.*
